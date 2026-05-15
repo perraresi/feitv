@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/FEItv/src/feitv/dao/ListaDAO.java</file>
+            <file>file:/C:/FEItv/src/feitv/FEItv.java</file>
+            <file>file:/C:/FEItv/src/feitv/connection/ConnectionFactory.java</file>
+            <file>file:/C:/FEItv/src/feitv/controller/ListaController.java</file>
+            <file>file:/C:/FEItv/src/feitv/controller/LoginController.java</file>
+            <file>file:/C:/FEItv/src/feitv/controller/VideoController.java</file>
+            <file>file:/C:/FEItv/src/feitv/dao/UsuarioDAO.java</file>
+            <file>file:/C:/FEItv/src/feitv/dao/VideoDAO.java</file>
+            <file>file:/C:/FEItv/src/feitv/model/Filme.java</file>
+            <file>file:/C:/FEItv/src/feitv/model/ListaReproducao.java</file>
+            <file>file:/C:/FEItv/src/feitv/model/Serie.java</file>
+            <file>file:/C:/FEItv/src/feitv/model/Usuario.java</file>
+            <file>file:/C:/FEItv/src/feitv/model/Video.java</file>
+            <file>file:/C:/FEItv/src/feitv/view/TelaBuscarVideo.java</file>
+            <file>file:/C:/FEItv/src/feitv/view/TelaCadastrarVideoAdmin.java</file>
+            <file>file:/C:/FEItv/src/feitv/view/TelaCadastro.java</file>
+            <file>file:/C:/FEItv/src/feitv/view/TelaConsultarUsuariosAdmin.java</file>
+            <file>file:/C:/FEItv/src/feitv/view/TelaEditarLista.java</file>
+            <file>file:/C:/FEItv/src/feitv/view/TelaEstatisticasAdmin.java</file>
+            <file>file:/C:/FEItv/src/feitv/view/TelaExcluirVideoAdmin.java</file>
+            <file>file:/C:/FEItv/src/feitv/view/TelaFavoritos.java</file>
+            <file>file:/C:/FEItv/src/feitv/view/TelaListas.java</file>
+            <file>file:/C:/FEItv/src/feitv/view/TelaLogin.java</file>
+            <file>file:/C:/FEItv/src/feitv/view/TelaPrincipal.java</file>
+            <file>file:/C:/FEItv/src/feitv/view/TelaPrincipalAdmin.java</file>
+            <file>file:/C:/FEItv/src/feitv/view/TelaSelecionarVideoLista.java</file>
+        </group>
+    </open-files>
+</project-private>
